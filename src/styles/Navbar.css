@@ -1,0 +1,107 @@
+/* ── Navbar ──────────────────────────────────────────────────────── */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 14px 32px;
+  transition: background 0.3s ease, backdrop-filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Frosted-glass effect after scrolling */
+.navbar.scrolled {
+  background: rgba(10, 10, 30, 0.75);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.navbar-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+.logo-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #a855f7);
+  box-shadow: 0 0 8px #a855f7aa;
+  animation: pulse-dot 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { box-shadow: 0 0 6px #a855f7aa; transform: scale(1); }
+  50%       { box-shadow: 0 0 14px #a855f7; transform: scale(1.25); }
+}
+
+/* Nav links — centered */
+.navbar-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 6px;
+  /* Push the links to the center by making the logo & links fight for space,
+     then we center the links within a pill */
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 5px 8px;
+}
+
+.navbar-links a {
+  display: block;
+  padding: 8px 22px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  transition: color 0.2s ease, background 0.2s ease;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+.navbar-links a:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-links a.active {
+  color: white;
+  background: linear-gradient(135deg, #3b82f6, #a855f7);
+  box-shadow: 0 2px 12px rgba(168, 85, 247, 0.4);
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .navbar-logo {
+    font-size: 0.85rem;
+  }
+
+  .navbar-links a {
+    padding: 7px 14px;
+    font-size: 0.8rem;
+  }
+}

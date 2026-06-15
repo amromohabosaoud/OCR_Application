@@ -1,0 +1,246 @@
+/* ══════════════════════════════════════════════════════════════════
+   TransformerFlow Section  ·  dark navy — blue/purple gradient
+══════════════════════════════════════════════════════════════════ */
+.transformer-flow-section {
+  width: 100%;
+  padding: 100px 20px 80px;
+  background: whitesmoke;
+  color: black;
+  box-sizing: border-box;
+}
+
+/* ── Header ──────────────────────────────────────────────────────── */
+.flow-header {
+  max-width: 1280px;
+  margin: 0 auto 64px;
+  text-align: center;
+}
+
+.flow-header h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  margin: 0 0 14px;
+  background: linear-gradient(135deg, #93c5fd 0%, #c084fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.flow-header p {
+  font-size: 1.05rem;
+  color: black;
+  margin: 0;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   FLOW DIAGRAM — horizontal cards with right-pointing SVG arrows
+══════════════════════════════════════════════════════════════════ */
+.flow-container {
+  max-width: 1280px;
+  margin: 0 auto 64px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.flow-diagram {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  min-width: 1200px;
+  margin: 0 auto;
+}
+
+.flow-item {
+  display: flex;
+  align-items: center;
+}
+
+.flow-card {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+  border: 1.5px solid rgba(59, 130, 246, 0.3);
+  border-radius: 16px;
+  padding: 30px 22px;
+  width: 180px;
+  text-align: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(12px);
+  flex-shrink: 0;
+}
+
+.flow-card:hover {
+  border-color: rgba(59, 130, 246, 0.75);
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(59, 130, 246, 0.3);
+}
+
+.card-icon {
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+  display: block;
+  animation: flowFloat 3s ease-in-out infinite;
+}
+
+.flow-item:nth-child(2) .card-icon {
+  animation-delay: 0.3s;
+}
+
+.flow-item:nth-child(3) .card-icon {
+  animation-delay: 0.6s;
+}
+
+.flow-item:nth-child(4) .card-icon {
+  animation-delay: 0.9s;
+}
+
+.flow-item:nth-child(5) .card-icon {
+  animation-delay: 1.2s;
+}
+
+.flow-item:nth-child(6) .card-icon {
+  animation-delay: 1.5s;
+}
+
+@keyframes flowFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.flow-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: black;
+}
+
+.card-description {
+  font-size: 0.8rem;
+  color: black;
+  margin: 0 0 6px;
+  line-height: 1.5;
+}
+
+.card-details {
+  font-size: 0.72rem;
+  color: #64748b;
+  margin: 0;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/* Horizontal arrow connector */
+.flow-arrow {
+  width: 52px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3b82f6;
+  flex-shrink: 0;
+}
+
+.flow-arrow svg {
+  width: 52px;
+  height: 24px;
+  opacity: 0.65;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   STATS ROW
+══════════════════════════════════════════════════════════════════ */
+.flow-stats {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding-top: 56px;
+  border-top: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+.stat-box {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.12) 0%, rgba(168, 85, 247, 0.12) 100%);
+  padding: 28px 20px;
+  border-radius: 14px;
+  text-align: center;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(59, 130, 246, 0.2);
+}
+
+.stat-box h4 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  margin: 0 0 8px;
+  background: linear-gradient(135deg, #3b82f6, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.stat-box p {
+  font-size: 0.88rem;
+  color: black;
+  margin: 0;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .flow-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .flow-diagram {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    min-width: unset;
+  }
+
+  .flow-arrow {
+    display: none;
+  }
+
+  .flow-card {
+    width: 160px;
+  }
+}
+
+@media (max-width: 640px) {
+  .transformer-flow-section {
+    padding: 80px 16px 56px;
+  }
+
+  .flow-stats {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .flow-card {
+    width: 140px;
+    padding: 22px 16px;
+  }
+
+  .card-icon {
+    font-size: 2.2rem;
+  }
+}
