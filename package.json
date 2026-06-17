@@ -1,6 +1,6 @@
 {
   "name": "ocr-aplication",
-  "homepage": "https://amroabosaoud.github.io/InkToDigitalIntelligence/",
+  "homepage": "https://amroabosaoud.github.io/OCR_Application/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,7 +9,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "preinstall": "npm run build",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
